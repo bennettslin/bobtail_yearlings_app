@@ -9,7 +9,7 @@ const Wrapper = ({ children }) => (
         {...{
             className: cx(
                 'Wrapper',
-                'abF'
+                'PtSansNarrow'
             )
         }}
     >

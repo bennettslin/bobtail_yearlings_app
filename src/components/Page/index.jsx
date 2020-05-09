@@ -4,11 +4,15 @@ import cx from 'classnames'
 
 import './style.scss'
 
-const Page = ({ children }) => (
+const Page = ({
+    className,
+    children
+}) => (
     <div
         {...{
             className: cx(
-                'Page'
+                'Page',
+                className
             )
         }}
     >
@@ -17,6 +21,7 @@ const Page = ({ children }) => (
 )
 
 Page.propTypes = {
+    className: PropTypes.string.isRequired,
     children: PropTypes.node.isRequired
 }
 
