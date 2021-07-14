@@ -43,7 +43,6 @@ const MailingList = () => {
             {...{
                 className: cx(
                     'MailingList',
-                    'responsive__pageChild'
                 ),
                 action: EMAIL_ACTION,
                 method: 'post',

@@ -1,7 +1,6 @@
 import React from 'react'
 import PropTypes from 'prop-types'
 import cx from 'classnames'
-
 import './style.scss'
 
 const Page = ({
@@ -12,7 +11,6 @@ const Page = ({
         {...{
             className: cx(
                 'Page',
-                'responsive__page',
                 className
             ),
         }}
