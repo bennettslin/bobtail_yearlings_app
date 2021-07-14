@@ -1,8 +1,7 @@
 import React from 'react'
 import cx from 'classnames'
 import PropTypes from 'prop-types'
-
-import './style.scss'
+import './style'
 
 const Anchor = ({
     className,
