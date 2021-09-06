@@ -5,8 +5,8 @@ import ShareButton from '..'
 import Svg from '../../../Svg'
 import twitter from '../../../../assets/svgs/twitter.svg'
 import { mapSelectedPage } from '../../../../redux/page/selector'
-import { openSocialMediaPopup } from '../helper'
-import { TWITTER_ID } from '../../../../constants/socialMedia'
+import { openSocialMediaPopup } from '../../../../utils/socialMedia'
+import { TWITTER_KEY } from '../../../../constants/socialMedia'
 
 const TwitterButton = () => {
     const selectedPage = useSelector(mapSelectedPage)
@@ -14,7 +14,8 @@ const TwitterButton = () => {
     const handleButtonClick = () => {
         openSocialMediaPopup({
             page: selectedPage,
-            brandId: TWITTER_ID,
+            brandId: TWITTER_KEY,
+            socialMediaKey: 'share',
         })
     }
 
@@ -24,7 +25,7 @@ const TwitterButton = () => {
                 className: cx(
                     'TwitterButton',
                 ),
-                id: TWITTER_ID,
+                id: TWITTER_KEY,
                 handleButtonClick,
             }}
         >

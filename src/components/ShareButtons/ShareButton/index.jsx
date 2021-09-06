@@ -7,8 +7,8 @@ import './style'
 const ShareButton = forwardRef(({
     className,
     id,
+    handleButtonClick,
     children,
-    ...rest
 
 }, ref) => (
     <Button
@@ -19,7 +19,7 @@ const ShareButton = forwardRef(({
                 className,
             ),
             analyticsLabel: `ShareButton__${id}`,
-            ...rest,
+            handleButtonClick,
         }}
     >
         {children}
